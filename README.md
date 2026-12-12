@@ -54,4 +54,4 @@ A full run takes about 10–15 minutes on a laptop CPU. AutoTS and the Temporal 
 - Model orders and hyper-parameters are chosen using training data only.
 - The `is_holiday` flag is identical to Sunday. ARIMAX therefore uses weekday dummy variables instead.
 - Dates with no records would be treated as zero visits; this dataset has no missing dates.
-- Exact duplicate rows are flagged but not deleted.
+- Exact duplicate rows are flagged but not deleted. 
